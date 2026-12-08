@@ -8,4 +8,4 @@ Follow these steps to run the application locally on a clean environment:
 
 1. **Install Dependencies:**
    ```bash
-   python -m pip install -r requirements.txt"
+   python -m pip install -r requirements.txt
